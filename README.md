@@ -16,7 +16,9 @@ My main objectives were to:
 *	Gain confidence through hands-on coding exercises.
 
 ## 📚 Topics Covered
-Throughout the 30 days, I explored several core Python concepts, including:
+
+Each day's file contains the main part of the lessons, exercises and solutions completed as part of the challenge.
+I explored several core Python concepts, including:
 
 - 01 :	Introduction
 - 02	: Variable, Function
@@ -44,12 +46,6 @@ Throughout the 30 days, I explored several core Python concepts, including:
 - 24	: Statistics, Numpy
 - 25	: Pandas
 - 26 – 30 : Python for Web, Flask application, MongoDB, API
-
-
-## 📂 Repository Structure
-The repository is organized by day, making it easy to navigate through the different exercises and topics.
-
-Each day's folder contains the main part of the lessons, exercises and solutions completed as part of the challenge.
 
 ## 🛠️ Technologies & Tools
 The main technologies and tools used throughout this learning journey:
